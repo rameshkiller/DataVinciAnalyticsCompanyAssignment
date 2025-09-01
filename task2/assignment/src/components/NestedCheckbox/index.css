@@ -1,0 +1,74 @@
+/* General page styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.nested-checkbox-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.nested-checkbox-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Checkbox styling */
+label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  accent-color: #f1b434; /* Custom checkbox color */
+}
+
+/* Category styling */
+.category {
+  margin-top: 15px;
+  padding-left: 10px;
+  border-left: 2px solid #f1b434;
+}
+
+/* Nested items */
+.items {
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+.items label {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+/* Hover effect */
+label:hover {
+  color: #f1b434;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .nested-checkbox-container {
+    padding: 20px;
+  }
+
+  label {
+    font-size: 14px;
+  }
+}
+ 
